@@ -2,7 +2,6 @@
 
 > A community-maintained database of prompts that cause LLMs to recommend vulnerable, outdated, or hallucinated packages.
 
-[![entries](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fk1zzmit.github.io%2Flollm%2Fentries.json&query=%24.count&label=entries&color=ff3c3c)](https://k1zzmit.github.io/lollm)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-00e5ff.svg)](https://github.com/k1zzmit/lollm/pulls)
 
 ---
